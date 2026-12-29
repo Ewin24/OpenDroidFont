@@ -14,5 +14,6 @@ First phase 0 probe. Not yet run on a physical phone.
 - Detection of applied and reverted fonts, compared with the tester's answer.
 - Report to copy, with nothing sent.
 - Spanish and English interface.
+- Apache License 2.0 and contribution guide.
 
 [0.1.0]: https://github.com/Ewin24/OpenDroidFont/releases/tag/v0.1.0

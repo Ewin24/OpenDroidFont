@@ -34,3 +34,4 @@ Out of scope: bypassing Xiaomi's authorization (certificates, modules, modified 
 - 2026-12-29: `flutter test` 17 passed, `flutter analyze` clean, release APK builds. No phone or emulator was available, so previews, Downloads, opening Themes and font comparison have not run yet.
 - Next: T4. Pending user decisions are at the end of `docs/requirements.md`.
 - L2 (2026-12-29), user request verbatim: "realiza commits y todo lo que corresponda a git de forma separada y limpia, tambien deja listo readme, versiones, etc". Version 0.1.0, not pushed.
+- L3 (2026-12-29), user request verbatim: "ponle una licencia que permita que la gente ayude a hacer crecer el proyecto y me quite responsabilidad sobre su uso". Chosen: Apache License 2.0. This settles the open source question in pending decision 5 of the requirements.

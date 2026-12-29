@@ -68,6 +68,16 @@ Versions follow [Semantic Versioning](https://semver.org) and are listed in [CHA
 
 Commits use `<gitmoji> <type>(<scope>): <subject>`, for example `✨ feat(mtz): build Xiaomi font theme packages`.
 
-## Licenses
+## Contribute
 
-The license of this code has not been decided yet. The bundled fonts, Comfortaa and Pacifico, are under the SIL Open Font License 1.1; see `assets/fonts/`. The `.mtz` layout was learned from [hyperos-font-mtz](https://github.com/zhangswings/hyperos-font-mtz) (MIT).
+Reports from real phones, code and translations are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License and disclaimer
+
+Copyright 2026 Edwin Trigos and contributors. The code is under the [Apache License 2.0](LICENSE): you may use, change and share it, also commercially, if you keep the notices.
+
+The software is provided "as is", without warranties. Changing the system font is at your own risk; sections 7 and 8 of the license limit the liability of the authors. You are responsible for having the right to use the fonts you import.
+
+This project is independent. It is not affiliated with or endorsed by Xiaomi, Google or the authors of the fonts.
+
+The bundled fonts, Comfortaa and Pacifico, are under the SIL Open Font License 1.1; see `assets/fonts/`. The `.mtz` layout was learned from [hyperos-font-mtz](https://github.com/zhangswings/hyperos-font-mtz) (MIT).
