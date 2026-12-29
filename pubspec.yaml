@@ -1,0 +1,26 @@
+name: opendroidfont
+description: "Phase 0 probe: apply open source fonts on Xiaomi phones."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  archive: ^4.8.3
+  crypto: ^3.0.8
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  pigeon: ^32.0.0
+
+flutter:
+  uses-material-design: true
